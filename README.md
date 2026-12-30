@@ -72,16 +72,6 @@
         &nbsp;<a href="https://github.com/apowaf/TinyFlow/commits"><img src="https://img.shields.io/github/last-commit/apowaf/TinyFlow?style=flat-square&color=30363d&labelColor=161b22" alt="TinyFlow Last Commit" height="22" /></a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/apowaf/UplayApps">UplayApps</a></h3>
-      <p>Collection of Uplay Apps (Downloader, Manifests Dumper, etc)</p>
-      <p>
-        <a href="https://github.com/apowaf/UplayApps"><img src="https://img.shields.io/github/languages/top/apowaf/UplayApps?style=flat-square&color=9b4f96&labelColor=161b22" alt="UplayApps Top Language" height="22" /></a>
-        &nbsp;<a href="https://github.com/apowaf/UplayApps/commits"><img src="https://img.shields.io/github/last-commit/apowaf/UplayApps?style=flat-square&color=30363d&labelColor=161b22" alt="UplayApps Last Commit" height="22" /></a>
-      </p>
-    </td>
-  </tr>
-  <tr>
     <td colspan="2" valign="top">
       <h3><a href="https://github.com/apowaf/c-ar-vr">c-ar-vr</a></h3>
       <p>Cooking somthing for the future, It'll be ready when it's ready</p>
